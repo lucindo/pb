@@ -33,6 +33,7 @@ No required action — the deferred typescript 7 bump is the only known pending 
 - `.github/dependabot.yml` was removed — do not re-add it; Dependabot security alerts/updates are a separate, already-enabled repo setting unaffected by that file.
 - Transitive dev-dep advisories are moved in place with `npm update <pkg>` — never via `overrides` or by widening `package.json` ranges.
 - `.project/` doc commits go straight to `main` — do not branch or PR them.
+- minimatch 10 / glob 11 advisories are accepted dev-only risk (Dependabot alerts dismissed) — do not chase them until workbox-build accepts glob 13.
 
 # hazards
 - `index.html`: the FOUC pre-paint script hardcodes the state key and `prefs.theme` path — changing `storage.ts`'s key or shape without it causes a theme flash.
